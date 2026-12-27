@@ -1,0 +1,68 @@
+/**
+ * Frontend preview records for payload mutation/transformation history.
+ *
+ * MOCK DATA ONLY — never import directly inside UI components.
+ */
+
+export const MOCK_TRANSFORMATION_HISTORY = Object.freeze([
+  {
+    id: 'txn-9012',
+    contractId: 'contract-users-get',
+    endpoint: '/v1/users/{id}',
+    method: 'GET',
+    timestamp: '2026-12-27T08:18:12.000Z',
+    mappingId: 1,
+    old: 'name',
+    new: 'full_name',
+    confidence: 0.9519,
+    status: 'auto',
+    latencyMs: 3.4,
+    beforeSnippet: { name: 'Riya Verma' },
+    afterSnippet: { full_name: 'Riya Verma' },
+  },
+  {
+    id: 'txn-9011',
+    contractId: 'contract-users-get',
+    endpoint: '/v1/users/{id}',
+    method: 'GET',
+    timestamp: '2026-12-27T08:18:12.000Z',
+    mappingId: 2,
+    old: 'user_id',
+    new: 'id',
+    confidence: 0.9306,
+    status: 'auto',
+    latencyMs: 2.1,
+    beforeSnippet: { user_id: 'usr_10492' },
+    afterSnippet: { id: 'usr_10492' },
+  },
+  {
+    id: 'txn-9004',
+    contractId: 'contract-checkout-post',
+    endpoint: '/v1/checkout/session',
+    method: 'POST',
+    timestamp: '2026-12-27T08:04:19.000Z',
+    mappingId: 101,
+    old: 'billing.address.postal_code',
+    new: 'billing.address.zip_code',
+    confidence: 0.9142,
+    status: 'auto',
+    latencyMs: 4.8,
+    beforeSnippet: { billing: { address: { postal_code: '560001' } } },
+    afterSnippet: { billing: { address: { zip_code: '560001' } } },
+  },
+  {
+    id: 'txn-8997',
+    contractId: 'contract-invoices-get',
+    endpoint: '/v1/invoices/{invoice_id}',
+    method: 'GET',
+    timestamp: '2026-12-27T07:42:51.000Z',
+    mappingId: 202,
+    old: 'invoice.curr',
+    new: 'invoice.currency_code',
+    confidence: 0.7421,
+    status: 'approved',
+    latencyMs: 2.9,
+    beforeSnippet: { invoice: { curr: 'USD' } },
+    afterSnippet: { invoice: { currency_code: 'USD' } },
+  },
+]);

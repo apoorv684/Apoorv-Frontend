@@ -1,0 +1,41 @@
+.wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.track {
+  width: 68px;
+  height: 5px;
+  border-radius: var(--radius-full);
+  background-color: var(--bg-active);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width var(--duration-base) var(--ease-standard);
+}
+
+.fillAuto {
+  background-color: var(--conf-auto);
+}
+
+.fillReview {
+  background-color: var(--conf-review);
+}
+
+.fillSuppressed {
+  background-color: var(--conf-suppressed);
+}
+
+.value {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+  color: var(--text-primary);
+  min-width: 46px;
+}

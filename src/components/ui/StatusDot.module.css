@@ -1,0 +1,32 @@
+.dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: var(--radius-full);
+  flex-shrink: 0;
+}
+
+.md {
+  width: 8px;
+  height: 8px;
+}
+
+.neutral {
+  background-color: var(--status-neutral);
+}
+
+.success {
+  background-color: var(--status-success);
+}
+
+.warning {
+  background-color: var(--status-warning);
+}
+
+.danger {
+  background-color: var(--status-danger);
+}
+
+.info {
+  background-color: var(--status-info);
+}

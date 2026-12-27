@@ -1,0 +1,46 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-default);
+  background-color: var(--bg-canvas);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.04em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.get {
+  color: var(--status-success-text);
+  border-color: var(--status-success-border);
+  background-color: var(--status-success-muted);
+}
+
+.post {
+  color: var(--status-info-text);
+  border-color: var(--status-info-border);
+  background-color: var(--status-info-muted);
+}
+
+.put,
+.patch {
+  color: var(--status-warning-text);
+  border-color: var(--status-warning-border);
+  background-color: var(--status-warning-muted);
+}
+
+.delete {
+  color: var(--status-danger-text);
+  border-color: var(--status-danger-border);
+  background-color: var(--status-danger-muted);
+}
+
+.default {
+  color: var(--text-secondary);
+}

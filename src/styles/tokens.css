@@ -1,0 +1,196 @@
+:root {
+  color-scheme: dark;
+
+  /* -------------------------------------------------------------------------
+   * Surfaces (Charcoal Dark Scale — flat, zero gradients/glows)
+   * ---------------------------------------------------------------------- */
+  --bg-canvas: #0f1012;
+  --bg-sidebar: #121316;
+  --bg-surface: #16181c;
+  --bg-elevated: #1c1f24;
+  --bg-hover: #1f2329;
+  --bg-active: #252a32;
+  --bg-code: #111317;
+  --bg-input: #121418;
+
+  /* -------------------------------------------------------------------------
+   * Borders (Hairline Precision)
+   * ---------------------------------------------------------------------- */
+  --border-subtle: #23262d;
+  --border-default: #292d35;
+  --border-strong: #343a45;
+  --border-focus: #3b82f6;
+
+  /* -------------------------------------------------------------------------
+   * Text Hierarchy
+   * ---------------------------------------------------------------------- */
+  --text-primary: #e6e8ec;
+  --text-secondary: #9ca3af;
+  --text-muted: #6b7280;
+  --text-disabled: #4b5260;
+  --text-inverse: #0f1012;
+
+  /* -------------------------------------------------------------------------
+   * Accent (Subtle Blue)
+   * ---------------------------------------------------------------------- */
+  --accent: #3b82f6;
+  --accent-hover: #4f8ff7;
+  --accent-text: #7ab0fc;
+  --accent-muted: rgba(59, 130, 246, 0.12);
+  --accent-border: rgba(59, 130, 246, 0.34);
+
+  /* -------------------------------------------------------------------------
+   * Semantic Statuses (Restrained, Muted Saturation)
+   * ---------------------------------------------------------------------- */
+  --status-success: #34a867;
+  --status-success-text: #5ec288;
+  --status-success-muted: rgba(52, 168, 103, 0.12);
+  --status-success-border: rgba(52, 168, 103, 0.3);
+
+  --status-warning: #d49b35;
+  --status-warning-text: #e3b459;
+  --status-warning-muted: rgba(212, 155, 53, 0.12);
+  --status-warning-border: rgba(212, 155, 53, 0.3);
+
+  --status-danger: #d9534f;
+  --status-danger-text: #e57a77;
+  --status-danger-muted: rgba(217, 83, 79, 0.12);
+  --status-danger-border: rgba(217, 83, 79, 0.3);
+
+  --status-info: #5b9bf8;
+  --status-info-text: #85b6fa;
+  --status-info-muted: rgba(91, 155, 248, 0.12);
+  --status-info-border: rgba(91, 155, 248, 0.3);
+
+  --status-neutral: #6b7280;
+  --status-neutral-text: #9ca3af;
+  --status-neutral-muted: rgba(107, 114, 128, 0.14);
+  --status-neutral-border: rgba(107, 114, 128, 0.3);
+
+  /* -------------------------------------------------------------------------
+   * Domain Tokens — Backend Confidence Rules
+   * auto >= 0.85 | review >= 0.50 and < 0.85 | suppressed < 0.50
+   * ---------------------------------------------------------------------- */
+  --conf-auto: var(--status-success);
+  --conf-auto-text: var(--status-success-text);
+  --conf-auto-bg: var(--status-success-muted);
+  --conf-auto-border: var(--status-success-border);
+
+  --conf-review: var(--status-warning);
+  --conf-review-text: var(--status-warning-text);
+  --conf-review-bg: var(--status-warning-muted);
+  --conf-review-border: var(--status-warning-border);
+
+  --conf-suppressed: var(--status-neutral);
+  --conf-suppressed-text: var(--status-neutral-text);
+  --conf-suppressed-bg: var(--status-neutral-muted);
+  --conf-suppressed-border: var(--status-neutral-border);
+
+  /* -------------------------------------------------------------------------
+   * Domain Tokens — Schema Change Types
+   * added | removed | type_changed | unsupported (JSON arrays)
+   * ---------------------------------------------------------------------- */
+  --change-added: var(--status-success);
+  --change-added-text: var(--status-success-text);
+  --change-added-bg: var(--status-success-muted);
+  --change-added-border: var(--status-success-border);
+
+  --change-removed: var(--status-danger);
+  --change-removed-text: var(--status-danger-text);
+  --change-removed-bg: var(--status-danger-muted);
+  --change-removed-border: var(--status-danger-border);
+
+  --change-type-changed: var(--status-warning);
+  --change-type-changed-text: var(--status-warning-text);
+  --change-type-changed-bg: var(--status-warning-muted);
+  --change-type-changed-border: var(--status-warning-border);
+
+  --change-unsupported: var(--status-neutral);
+  --change-unsupported-text: var(--status-neutral-text);
+  --change-unsupported-bg: var(--status-neutral-muted);
+  --change-unsupported-border: var(--status-neutral-border);
+
+  /* -------------------------------------------------------------------------
+   * Typography (Geist + Geist Mono bundled via @fontsource-variable)
+   * ---------------------------------------------------------------------- */
+  --font-sans: 'Geist Variable', 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'Geist Mono Variable', 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --text-xs: 0.6875rem;   /* 11px — table headers, micro labels */
+  --text-sm: 0.75rem;     /* 12px — mono paths, badges, metadata */
+  --text-base: 0.8125rem; /* 13px — default UI & table cell text */
+  --text-md: 0.875rem;    /* 14px — section headings */
+  --text-lg: 1rem;        /* 16px — card titles, modal headers */
+  --text-xl: 1.25rem;     /* 20px — page titles */
+  --text-2xl: 1.5rem;     /* 24px — primary KPI numbers */
+
+  --leading-tight: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.6;
+
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.04em;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+
+  /* -------------------------------------------------------------------------
+   * Spacing Scale (4px base grid)
+   * ---------------------------------------------------------------------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* -------------------------------------------------------------------------
+   * Radii
+   * ---------------------------------------------------------------------- */
+  --radius-xs: 3px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-full: 9999px;
+
+  /* -------------------------------------------------------------------------
+   * Elevation (Neutral shadows only for floating layers)
+   * ---------------------------------------------------------------------- */
+  --shadow-none: none;
+  --shadow-overlay: 0 12px 32px rgba(0, 0, 0, 0.45), 0 0 0 1px var(--border-subtle);
+  --shadow-popover: 0 6px 18px rgba(0, 0, 0, 0.4), 0 0 0 1px var(--border-default);
+
+  /* -------------------------------------------------------------------------
+   * Layout Dimensions
+   * ---------------------------------------------------------------------- */
+  --sidebar-width: 232px;
+  --sidebar-collapsed-width: 56px;
+  --topbar-height: 48px;
+  --drawer-width: 480px;
+  --table-row-height: 40px;
+  --content-max-width: 1440px;
+
+  /* -------------------------------------------------------------------------
+   * Motion (Restrained, fast UI transitions)
+   * ---------------------------------------------------------------------- */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --duration-fast: 120ms;
+  --duration-base: 160ms;
+  --duration-slow: 220ms;
+
+  /* -------------------------------------------------------------------------
+   * Z-Index Layers
+   * ---------------------------------------------------------------------- */
+  --z-base: 0;
+  --z-sticky: 10;
+  --z-topbar: 20;
+  --z-sidebar: 30;
+  --z-backdrop: 40;
+  --z-drawer: 50;
+  --z-popover: 60;
+}
